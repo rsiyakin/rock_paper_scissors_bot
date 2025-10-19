@@ -1,0 +1,2 @@
+# rock_paper_scissors_bot
+kamen_nojnici_bumaga
